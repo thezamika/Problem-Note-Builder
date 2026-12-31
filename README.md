@@ -1,10 +1,10 @@
-# Clinical Tools
+# Papyrus
 
 One page with four tools: Problem Note Generator, Medication Reconciliation, Data Parser, and Complications & Risk Factors.
 
 Open it here: https://thezamika.github.io/Problem-Note-Builder/
 
-The version number is beside "Clinical Tools" at the top of the page. Refresh the page to get the newest version.
+The version number is beside "Papyrus" at the top of the page. Refresh the page to get the newest version.
 
 What you paste stays in your browser. The page makes no connections after it loads.
 
